@@ -318,5 +318,21 @@
     "gross": -805.0,
     "friction": 15.0,
     "net": -820.0
+  },
+  {
+    "date": "2026-11-30",
+    "sym": "BAJAJHLDNG.NS",
+    "side": "BUY",
+    "buy_time": "12:35 IST",
+    "sell_time": "14:30 IST",
+    "qty": 3,
+    "entry": 12221.0,
+    "exit_price": 12045.0,
+    "target": 12593.75,
+    "stop": 11972.5,
+    "outcome": "1430_CUT_EARLY",
+    "gross": -528.0,
+    "friction": 15.0,
+    "net": -543.0
   }
 ]
