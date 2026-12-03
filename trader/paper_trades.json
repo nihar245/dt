@@ -369,18 +369,18 @@
   },
   {
     "date": "2026-12-03",
-    "sym": "M&M.NS",
+    "sym": "TECHM.NS",
     "side": "SELL",
-    "buy_time": "09:55 IST",
-    "sell_time": "10:20 IST (Live)",
-    "qty": 19,
-    "entry": 3395.0,
-    "exit_price": 3382.5,
-    "target": 3329.23,
-    "stop": 3438.85,
+    "buy_time": "10:40 IST",
+    "sell_time": "11:00 IST (Live)",
+    "qty": 47,
+    "entry": 888.3,
+    "exit_price": 889.85,
+    "target": 861.49,
+    "stop": 906.17,
     "outcome": "IN_FLIGHT",
-    "gross": 237.5,
+    "gross": -72.85,
     "friction": 15.0,
-    "net": 222.5
+    "net": -87.85
   }
 ]
