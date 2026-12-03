@@ -369,18 +369,18 @@
   },
   {
     "date": "2026-12-03",
-    "sym": "SHREECEM.NS",
+    "sym": "M&M.NS",
     "side": "SELL",
-    "buy_time": "09:45 IST",
-    "sell_time": "09:50 IST (Live)",
-    "qty": 3,
-    "entry": 24615.0,
-    "exit_price": 24585.0,
-    "target": 24281.25,
-    "stop": 24837.5,
+    "buy_time": "09:55 IST",
+    "sell_time": "10:20 IST (Live)",
+    "qty": 19,
+    "entry": 3395.0,
+    "exit_price": 3382.5,
+    "target": 3329.23,
+    "stop": 3438.85,
     "outcome": "IN_FLIGHT",
-    "gross": 90.0,
+    "gross": 237.5,
     "friction": 15.0,
-    "net": 75.0
+    "net": 222.5
   }
 ]
