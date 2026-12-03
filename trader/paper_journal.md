@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-02 06:24:46 IST  
+**Last Updated:** 2026-12-03 04:21:12 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -8,7 +8,7 @@
 
 ## Summary Performance (Closed Trades)
 
-- **Total Paper Trades Executed:** 19 (Active In-Flight: 4)
+- **Total Paper Trades Executed:** 19 (Active In-Flight: 5)
 - **Win Rate:** 47.4% (9/19)
 - **Cumulative Gross PnL:** ₹-77.71
 - **Total Platform Friction:** -₹420.00
@@ -43,3 +43,4 @@
 | 2026-11-30 | `BAJAJHLDNG.NS` | BUY | 12:35 IST | 14:30 IST | 3 | 12221.00 | 12045.00 | 12593.75 | 11972.50 | 1430_CUT_EARLY | -528.00 | -15.00 | **-543.00** |
 | 2026-12-01 | `MARUTI.NS` | SELL | 11:40 IST | 14:45 IST | 3 | 13650.00 | 13747.00 | 13251.75 | 13915.50 | 1430_CUT_EARLY | -291.00 | -15.00 | **-306.00** |
 | 2026-12-02 | `CUMMINSIND.NS` | SELL | 11:00 IST | 11:50 IST (Live) | 14 | 4254.10 | 4245.10 | 4167.78 | 4311.65 | **IN_FLIGHT** | +126.00 | -15.00 | **+111.00** |
+| 2026-12-03 | `SHREECEM.NS` | SELL | 09:45 IST | 09:50 IST (Live) | 3 | 24615.00 | 24585.00 | 24281.25 | 24837.50 | **IN_FLIGHT** | +90.00 | -15.00 | **+75.00** |

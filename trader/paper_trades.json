@@ -366,5 +366,21 @@
     "gross": 126.0,
     "friction": 15.0,
     "net": 111.0
+  },
+  {
+    "date": "2026-12-03",
+    "sym": "SHREECEM.NS",
+    "side": "SELL",
+    "buy_time": "09:45 IST",
+    "sell_time": "09:50 IST (Live)",
+    "qty": 3,
+    "entry": 24615.0,
+    "exit_price": 24585.0,
+    "target": 24281.25,
+    "stop": 24837.5,
+    "outcome": "IN_FLIGHT",
+    "gross": 90.0,
+    "friction": 15.0,
+    "net": 75.0
   }
 ]
