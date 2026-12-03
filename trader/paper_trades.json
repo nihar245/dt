@@ -369,18 +369,18 @@
   },
   {
     "date": "2026-12-03",
-    "sym": "TECHM.NS",
+    "sym": "DIXON.NS",
     "side": "SELL",
-    "buy_time": "10:40 IST",
-    "sell_time": "11:00 IST (Live)",
-    "qty": 47,
-    "entry": 888.3,
-    "exit_price": 889.85,
-    "target": 861.49,
-    "stop": 906.17,
+    "buy_time": "11:50 IST",
+    "sell_time": "13:25 IST (Live)",
+    "qty": 2,
+    "entry": 12934.0,
+    "exit_price": 12912.0,
+    "target": 12396.25,
+    "stop": 13292.5,
     "outcome": "IN_FLIGHT",
-    "gross": -72.85,
+    "gross": 44.0,
     "friction": 15.0,
-    "net": -87.85
+    "net": 29.0
   }
 ]
