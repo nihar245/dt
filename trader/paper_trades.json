@@ -382,5 +382,21 @@
     "gross": -216.0,
     "friction": 15.0,
     "net": -231.0
+  },
+  {
+    "date": "2026-12-04",
+    "sym": "AXISBANK.NS",
+    "side": "BUY",
+    "buy_time": "10:15 IST",
+    "sell_time": "10:35 IST (Live)",
+    "qty": 20,
+    "entry": 1448.4,
+    "exit_price": 1453.5,
+    "target": 1511.55,
+    "stop": 1406.3,
+    "outcome": "IN_FLIGHT",
+    "gross": 102.0,
+    "friction": 15.0,
+    "net": 87.0
   }
 ]
