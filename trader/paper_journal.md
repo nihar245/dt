@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-04 06:20:03 IST  
+**Last Updated:** 2026-12-04 15:08:03 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -44,4 +44,4 @@
 | 2026-12-01 | `MARUTI.NS` | SELL | 11:40 IST | 14:45 IST | 3 | 13650.00 | 13747.00 | 13251.75 | 13915.50 | 1430_CUT_EARLY | -291.00 | -15.00 | **-306.00** |
 | 2026-12-02 | `CUMMINSIND.NS` | SELL | 11:00 IST | 11:50 IST (Live) | 14 | 4254.10 | 4245.10 | 4167.78 | 4311.65 | **IN_FLIGHT** | +126.00 | -15.00 | **+111.00** |
 | 2026-12-03 | `DIXON.NS` | SELL | 11:50 IST | 14:30 IST | 2 | 12934.00 | 13042.00 | 12396.25 | 13292.50 | 1430_CUT_EARLY | -216.00 | -15.00 | **-231.00** |
-| 2026-12-04 | `AXISBANK.NS` | BUY | 10:15 IST | 11:45 IST (Live) | 20 | 1448.40 | 1454.30 | 1511.55 | 1406.30 | **IN_FLIGHT** | +118.00 | -15.00 | **+103.00** |
+| 2026-12-04 | `AXISBANK.NS` | BUY | 10:15 IST | 15:10 IST (Live) | 20 | 1448.40 | 1447.70 | 1511.55 | 1406.30 | **IN_FLIGHT** | -14.00 | -15.00 | **-29.00** |

@@ -388,15 +388,15 @@
     "sym": "AXISBANK.NS",
     "side": "BUY",
     "buy_time": "10:15 IST",
-    "sell_time": "11:45 IST (Live)",
+    "sell_time": "15:10 IST (Live)",
     "qty": 20,
     "entry": 1448.4,
-    "exit_price": 1454.3,
+    "exit_price": 1447.7,
     "target": 1511.55,
     "stop": 1406.3,
     "outcome": "IN_FLIGHT",
-    "gross": 118.0,
+    "gross": -14.0,
     "friction": 15.0,
-    "net": 103.0
+    "net": -29.0
   }
 ]
