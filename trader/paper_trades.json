@@ -414,5 +414,21 @@
     "gross": 520.0,
     "friction": 15.0,
     "net": 505.0
+  },
+  {
+    "date": "2026-12-08",
+    "sym": "WIPRO.NS",
+    "side": "BUY",
+    "buy_time": "10:40 IST",
+    "sell_time": "14:50 IST",
+    "qty": 221,
+    "entry": 202.18,
+    "exit_price": 201.0,
+    "target": 207.93,
+    "stop": 198.35,
+    "outcome": "1430_CUT_EARLY",
+    "gross": -260.78,
+    "friction": 15.0,
+    "net": -275.78
   }
 ]
