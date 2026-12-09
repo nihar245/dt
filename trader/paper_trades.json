@@ -430,5 +430,21 @@
     "gross": -260.78,
     "friction": 15.0,
     "net": -275.78
+  },
+  {
+    "date": "2026-12-09",
+    "sym": "DIXON.NS",
+    "side": "SELL",
+    "buy_time": "13:00 IST",
+    "sell_time": "15:15 IST",
+    "qty": 1,
+    "entry": 12908.0,
+    "exit_price": 12809.0,
+    "target": 11917.25,
+    "stop": 13568.5,
+    "outcome": "EOD_FLAT",
+    "gross": 99.0,
+    "friction": 15.0,
+    "net": 84.0
   }
 ]

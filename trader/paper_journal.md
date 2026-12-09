@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-08 21:01:52 IST  
+**Last Updated:** 2026-12-09 17:52:01 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -8,11 +8,11 @@
 
 ## Summary Performance (Closed Trades)
 
-- **Total Paper Trades Executed:** 22 (Active In-Flight: 5)
-- **Win Rate:** 45.5% (10/22)
-- **Cumulative Gross PnL:** ₹-34.49
-- **Total Platform Friction:** -₹465.00
-- **Cumulative Net PnL (After Fees):** **₹-499.49**
+- **Total Paper Trades Executed:** 23 (Active In-Flight: 5)
+- **Win Rate:** 47.8% (11/23)
+- **Cumulative Gross PnL:** ₹+64.51
+- **Total Platform Friction:** -₹480.00
+- **Cumulative Net PnL (After Fees):** **₹-415.49**
 
 ---
 
@@ -47,3 +47,4 @@
 | 2026-12-04 | `AXISBANK.NS` | BUY | 10:15 IST | 15:10 IST (Live) | 20 | 1448.40 | 1447.70 | 1511.55 | 1406.30 | **IN_FLIGHT** | -14.00 | -15.00 | **-29.00** |
 | 2026-12-07 | `BOSCHLTD.NS` | BUY | 10:20 IST | 14:30 IST | 1 | 55630.00 | 56150.00 | 57433.75 | 54427.50 | 1430_PROFIT_CLOSE | +520.00 | -15.00 | **+505.00** |
 | 2026-12-08 | `WIPRO.NS` | BUY | 10:40 IST | 14:50 IST | 221 | 202.18 | 201.00 | 207.93 | 198.35 | 1430_CUT_EARLY | -260.78 | -15.00 | **-275.78** |
+| 2026-12-09 | `DIXON.NS` | SELL | 13:00 IST | 15:15 IST | 1 | 12908.00 | 12809.00 | 11917.25 | 13568.50 | EOD_FLAT | +99.00 | -15.00 | **+84.00** |
