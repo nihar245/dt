@@ -446,5 +446,21 @@
     "gross": 435.0,
     "friction": 15.0,
     "net": 420.0
+  },
+  {
+    "date": "2026-12-10",
+    "sym": "CUMMINSIND.NS",
+    "side": "SELL",
+    "buy_time": "12:50 IST",
+    "sell_time": "14:30 IST",
+    "qty": 8,
+    "entry": 4234.7,
+    "exit_price": 4274.9,
+    "target": 4081.25,
+    "stop": 4337.0,
+    "outcome": "1430_CUT_EARLY",
+    "gross": -321.6,
+    "friction": 15.0,
+    "net": -336.6
   }
 ]
