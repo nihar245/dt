@@ -462,5 +462,21 @@
     "gross": -321.6,
     "friction": 15.0,
     "net": -336.6
+  },
+  {
+    "date": "2026-12-11",
+    "sym": "TMPV.NS",
+    "side": "BUY",
+    "buy_time": "09:50 IST",
+    "sell_time": "11:35 IST",
+    "qty": 168,
+    "entry": 261.7,
+    "exit_price": 269.28,
+    "target": 269.28,
+    "stop": 256.65,
+    "outcome": "TARGET",
+    "gross": 1273.44,
+    "friction": 15.0,
+    "net": 1258.44
   }
 ]

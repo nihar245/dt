@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-10 23:13:14 IST  
+**Last Updated:** 2026-12-11 20:47:23 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -8,11 +8,11 @@
 
 ## Summary Performance (Closed Trades)
 
-- **Total Paper Trades Executed:** 24 (Active In-Flight: 5)
-- **Win Rate:** 45.8% (11/24)
-- **Cumulative Gross PnL:** ₹+78.91
-- **Total Platform Friction:** -₹495.00
-- **Cumulative Net PnL (After Fees):** **₹-416.09**
+- **Total Paper Trades Executed:** 25 (Active In-Flight: 5)
+- **Win Rate:** 48.0% (12/25)
+- **Cumulative Gross PnL:** ₹+1,352.35
+- **Total Platform Friction:** -₹510.00
+- **Cumulative Net PnL (After Fees):** **₹+842.35**
 
 ---
 
@@ -49,3 +49,4 @@
 | 2026-12-08 | `WIPRO.NS` | BUY | 10:40 IST | 14:50 IST | 221 | 202.18 | 201.00 | 207.93 | 198.35 | 1430_CUT_EARLY | -260.78 | -15.00 | **-275.78** |
 | 2026-12-09 | `HCLTECH.NS` | BUY | 09:50 IST | 14:40 IST | 30 | 1587.50 | 1602.00 | 1629.50 | 1559.50 | 1430_PROFIT_CLOSE | +435.00 | -15.00 | **+420.00** |
 | 2026-12-10 | `CUMMINSIND.NS` | SELL | 12:50 IST | 14:30 IST | 8 | 4234.70 | 4274.90 | 4081.25 | 4337.00 | 1430_CUT_EARLY | -321.60 | -15.00 | **-336.60** |
+| 2026-12-11 | `TMPV.NS` | BUY | 09:50 IST | 11:35 IST | 168 | 261.70 | 269.28 | 269.28 | 256.65 | TARGET | +1,273.44 | -15.00 | **+1,258.44** |
