@@ -478,5 +478,21 @@
     "gross": 1273.44,
     "friction": 15.0,
     "net": 1258.44
+  },
+  {
+    "date": "2026-12-14",
+    "sym": "BERGEPAINT.NS",
+    "side": "SELL",
+    "buy_time": "13:00 IST",
+    "sell_time": "15:15 IST",
+    "qty": 115,
+    "entry": 435.85,
+    "exit_price": 434.05,
+    "target": 424.83,
+    "stop": 443.2,
+    "outcome": "EOD_FLAT",
+    "gross": 207.0,
+    "friction": 15.0,
+    "net": 192.0
   }
 ]
