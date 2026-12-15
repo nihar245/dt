@@ -494,5 +494,21 @@
     "gross": 207.0,
     "friction": 15.0,
     "net": 192.0
+  },
+  {
+    "date": "2026-12-15",
+    "sym": "CANBK.NS",
+    "side": "SELL",
+    "buy_time": "10:55 IST",
+    "sell_time": "11:25 IST (Live)",
+    "qty": 474,
+    "entry": 129.76,
+    "exit_price": 130.22,
+    "target": 127.07,
+    "stop": 131.55,
+    "outcome": "IN_FLIGHT",
+    "gross": -218.04,
+    "friction": 15.0,
+    "net": -233.04
   }
 ]
