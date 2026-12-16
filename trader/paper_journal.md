@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-15 05:56:50 IST  
+**Last Updated:** 2026-12-16 15:19:58 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -8,11 +8,11 @@
 
 ## Summary Performance (Closed Trades)
 
-- **Total Paper Trades Executed:** 26 (Active In-Flight: 6)
-- **Win Rate:** 50.0% (13/26)
-- **Cumulative Gross PnL:** ₹+1,559.35
-- **Total Platform Friction:** -₹525.00
-- **Cumulative Net PnL (After Fees):** **₹+1,034.35**
+- **Total Paper Trades Executed:** 27 (Active In-Flight: 6)
+- **Win Rate:** 51.9% (14/27)
+- **Cumulative Gross PnL:** ₹+1,943.35
+- **Total Platform Friction:** -₹540.00
+- **Cumulative Net PnL (After Fees):** **₹+1,403.35**
 
 ---
 
@@ -52,3 +52,4 @@
 | 2026-12-11 | `TMPV.NS` | BUY | 09:50 IST | 11:35 IST | 168 | 261.70 | 269.28 | 269.28 | 256.65 | TARGET | +1,273.44 | -15.00 | **+1,258.44** |
 | 2026-12-14 | `BERGEPAINT.NS` | SELL | 13:00 IST | 15:15 IST | 115 | 435.85 | 434.05 | 424.83 | 443.20 | EOD_FLAT | +207.00 | -15.00 | **+192.00** |
 | 2026-12-15 | `CANBK.NS` | SELL | 10:55 IST | 11:25 IST (Live) | 474 | 129.76 | 130.22 | 127.07 | 131.55 | **IN_FLIGHT** | -218.04 | -15.00 | **-233.04** |
+| 2026-12-16 | `DIVISLAB.NS` | SELL | 11:35 IST | 14:30 IST | 3 | 12706.00 | 12578.00 | 12349.00 | 12944.00 | 1430_PROFIT_CLOSE | +384.00 | -15.00 | **+369.00** |
