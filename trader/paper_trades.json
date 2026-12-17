@@ -526,5 +526,21 @@
     "gross": 384.0,
     "friction": 15.0,
     "net": 369.0
+  },
+  {
+    "date": "2026-12-17",
+    "sym": "MOTHERSON.NS",
+    "side": "BUY",
+    "buy_time": "10:45 IST",
+    "sell_time": "14:30 IST",
+    "qty": 294,
+    "entry": 172.19,
+    "exit_price": 169.66,
+    "target": 176.52,
+    "stop": 169.31,
+    "outcome": "1430_CUT_EARLY",
+    "gross": -743.82,
+    "friction": 15.0,
+    "net": -758.82
   }
 ]
