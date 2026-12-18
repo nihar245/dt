@@ -542,5 +542,21 @@
     "gross": -743.82,
     "friction": 15.0,
     "net": -758.82
+  },
+  {
+    "date": "2026-12-18",
+    "sym": "PNB.NS",
+    "side": "BUY",
+    "buy_time": "11:00 IST",
+    "sell_time": "13:15 IST",
+    "qty": 332,
+    "entry": 146.53,
+    "exit_price": 146.58,
+    "target": 150.37,
+    "stop": 143.97,
+    "outcome": "BREAKEVEN",
+    "gross": 15.0,
+    "friction": 15.0,
+    "net": 0.0
   }
 ]

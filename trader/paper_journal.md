@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-17 15:31:40 IST  
+**Last Updated:** 2026-12-18 10:29:28 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -8,10 +8,10 @@
 
 ## Summary Performance (Closed Trades)
 
-- **Total Paper Trades Executed:** 28 (Active In-Flight: 6)
-- **Win Rate:** 50.0% (14/28)
-- **Cumulative Gross PnL:** ₹+1,199.53
-- **Total Platform Friction:** -₹555.00
+- **Total Paper Trades Executed:** 29 (Active In-Flight: 6)
+- **Win Rate:** 48.3% (14/29)
+- **Cumulative Gross PnL:** ₹+1,214.53
+- **Total Platform Friction:** -₹570.00
 - **Cumulative Net PnL (After Fees):** **₹+644.53**
 
 ---
@@ -54,3 +54,4 @@
 | 2026-12-15 | `CANBK.NS` | SELL | 10:55 IST | 11:25 IST (Live) | 474 | 129.76 | 130.22 | 127.07 | 131.55 | **IN_FLIGHT** | -218.04 | -15.00 | **-233.04** |
 | 2026-12-16 | `DIVISLAB.NS` | SELL | 11:35 IST | 14:30 IST | 3 | 12706.00 | 12578.00 | 12349.00 | 12944.00 | 1430_PROFIT_CLOSE | +384.00 | -15.00 | **+369.00** |
 | 2026-12-17 | `MOTHERSON.NS` | BUY | 10:45 IST | 14:30 IST | 294 | 172.19 | 169.66 | 176.52 | 169.31 | 1430_CUT_EARLY | -743.82 | -15.00 | **-758.82** |
+| 2026-12-18 | `PNB.NS` | BUY | 11:00 IST | 13:15 IST | 332 | 146.53 | 146.58 | 150.37 | 143.97 | BREAKEVEN | +15.00 | -15.00 | **+0.00** |
