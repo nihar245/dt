@@ -558,5 +558,21 @@
     "gross": 15.0,
     "friction": 15.0,
     "net": 0.0
+  },
+  {
+    "date": "2026-12-21",
+    "sym": "VOLTAS.NS",
+    "side": "SELL",
+    "buy_time": "10:25 IST",
+    "sell_time": "14:30 IST",
+    "qty": 42,
+    "entry": 1161.2,
+    "exit_price": 1175.0,
+    "target": 1131.05,
+    "stop": 1181.3,
+    "outcome": "1430_CUT_EARLY",
+    "gross": -579.6,
+    "friction": 15.0,
+    "net": -594.6
   }
 ]
