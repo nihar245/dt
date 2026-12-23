@@ -590,5 +590,21 @@
     "gross": -286.2,
     "friction": 15.0,
     "net": -301.2
+  },
+  {
+    "date": "2026-12-23",
+    "sym": "BOSCHLTD.NS",
+    "side": "BUY",
+    "buy_time": "12:30 IST",
+    "sell_time": "15:00 IST",
+    "qty": 4,
+    "entry": 3035.0,
+    "exit_price": 3140.0,
+    "target": 3308.75,
+    "stop": 2852.5,
+    "outcome": "1430_PROFIT_CLOSE",
+    "gross": 420.0,
+    "friction": 15.0,
+    "net": 405.0
   }
 ]
