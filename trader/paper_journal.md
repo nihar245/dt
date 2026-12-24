@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-23 16:09:52 IST  
+**Last Updated:** 2026-12-24 11:25:00 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -8,11 +8,11 @@
 
 ## Summary Performance (Closed Trades)
 
-- **Total Paper Trades Executed:** 32 (Active In-Flight: 6)
-- **Win Rate:** 46.9% (15/32)
-- **Cumulative Gross PnL:** ₹+768.73
-- **Total Platform Friction:** -₹615.00
-- **Cumulative Net PnL (After Fees):** **₹+153.73**
+- **Total Paper Trades Executed:** 33 (Active In-Flight: 6)
+- **Win Rate:** 45.5% (15/33)
+- **Cumulative Gross PnL:** ₹+408.73
+- **Total Platform Friction:** -₹630.00
+- **Cumulative Net PnL (After Fees):** **₹-221.27**
 
 ---
 
@@ -58,3 +58,4 @@
 | 2026-12-21 | `VOLTAS.NS` | SELL | 10:25 IST | 14:30 IST | 42 | 1161.20 | 1175.00 | 1131.05 | 1181.30 | 1430_CUT_EARLY | -579.60 | -15.00 | **-594.60** |
 | 2026-12-22 | `CUMMINSIND.NS` | SELL | 11:45 IST | 14:45 IST | 9 | 4225.70 | 4257.50 | 4089.28 | 4316.65 | 1430_CUT_EARLY | -286.20 | -15.00 | **-301.20** |
 | 2026-12-23 | `BOSCHLTD.NS` | BUY | 12:30 IST | 15:00 IST | 4 | 3035.00 | 3140.00 | 3308.75 | 2852.50 | 1430_PROFIT_CLOSE | +420.00 | -15.00 | **+405.00** |
+| 2026-12-24 | `BOSCHLTD.NS` | SELL | 10:55 IST | 14:30 IST | 6 | 2920.00 | 2980.00 | 2728.75 | 3047.50 | 1430_CUT_EARLY | -360.00 | -15.00 | **-375.00** |
