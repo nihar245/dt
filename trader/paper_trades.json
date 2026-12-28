@@ -622,5 +622,21 @@
     "gross": -360.0,
     "friction": 15.0,
     "net": -375.0
+  },
+  {
+    "date": "2026-12-28",
+    "sym": "AMBUJACEM.NS",
+    "side": "BUY",
+    "buy_time": "12:55 IST",
+    "sell_time": "14:15 IST",
+    "qty": 158,
+    "entry": 330.1,
+    "exit_price": 330.19,
+    "target": 338.16,
+    "stop": 324.73,
+    "outcome": "BREAKEVEN",
+    "gross": 15.0,
+    "friction": 15.0,
+    "net": 0.0
   }
 ]
