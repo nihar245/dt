@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2026-12-30 16:43:35 IST  
+**Last Updated:** 2026-12-31 12:13:10 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -8,11 +8,11 @@
 
 ## Summary Performance (Closed Trades)
 
-- **Total Paper Trades Executed:** 36 (Active In-Flight: 6)
-- **Win Rate:** 41.7% (15/36)
-- **Cumulative Gross PnL:** ₹-408.77
-- **Total Platform Friction:** -₹675.00
-- **Cumulative Net PnL (After Fees):** **₹-1,083.77**
+- **Total Paper Trades Executed:** 37 (Active In-Flight: 6)
+- **Win Rate:** 40.5% (15/37)
+- **Cumulative Gross PnL:** ₹-736.77
+- **Total Platform Friction:** -₹690.00
+- **Cumulative Net PnL (After Fees):** **₹-1,426.77**
 
 ---
 
@@ -62,3 +62,4 @@
 | 2026-12-28 | `AMBUJACEM.NS` | BUY | 12:55 IST | 14:15 IST | 158 | 330.10 | 330.19 | 338.16 | 324.73 | BREAKEVEN | +15.00 | -15.00 | **+0.00** |
 | 2026-12-29 | `BOSCHLTD.NS` | BUY | 09:50 IST | 13:40 IST | 13 | 2855.00 | 2792.50 | 2948.75 | 2792.50 | STOP_LOSS | -812.50 | -15.00 | **-827.50** |
 | 2026-12-30 | `DIXON.NS` | BUY | 10:30 IST | 15:15 IST | 1 | 11516.00 | 11496.00 | 12264.50 | 11017.00 | EOD_FLAT | -20.00 | -15.00 | **-35.00** |
+| 2026-12-31 | `HAVELLS.NS` | SELL | 11:30 IST | 15:10 IST | 41 | 1025.90 | 1033.90 | 995.00 | 1046.50 | 1430_CUT_EARLY | -328.00 | -15.00 | **-343.00** |

@@ -670,5 +670,21 @@
     "gross": -20.0,
     "friction": 15.0,
     "net": -35.0
+  },
+  {
+    "date": "2026-12-31",
+    "sym": "HAVELLS.NS",
+    "side": "SELL",
+    "buy_time": "11:30 IST",
+    "sell_time": "15:10 IST",
+    "qty": 41,
+    "entry": 1025.9,
+    "exit_price": 1033.9,
+    "target": 995.0,
+    "stop": 1046.5,
+    "outcome": "1430_CUT_EARLY",
+    "gross": -328.0,
+    "friction": 15.0,
+    "net": -343.0
   }
 ]
