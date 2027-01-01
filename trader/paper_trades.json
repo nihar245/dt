@@ -686,5 +686,21 @@
     "gross": -328.0,
     "friction": 15.0,
     "net": -343.0
+  },
+  {
+    "date": "2027-01-01",
+    "sym": "PERSISTENT.NS",
+    "side": "BUY",
+    "buy_time": "10:05 IST",
+    "sell_time": "14:30 IST",
+    "qty": 11,
+    "entry": 6240.0,
+    "exit_price": 6213.5,
+    "target": 6355.88,
+    "stop": 6162.75,
+    "outcome": "1430_CUT_EARLY",
+    "gross": -291.5,
+    "friction": 15.0,
+    "net": -306.5
   }
 ]
