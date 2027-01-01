@@ -1,6 +1,6 @@
 # Intraday Paper Trading Live Journal & Execution Audit
 
-**Last Updated:** 2027-01-01 12:42:31 IST  
+**Last Updated:** 2027-01-01 13:13:44 IST  
 **Broker Engine:** Flattrade (Zero Brokerage | Est. Friction: ₹15.00/trade)  
 **Capital Risk Model:** ₹850 Risk per Trade | Target: 1.5R | Breakeven at +0.7R
 
@@ -10,9 +10,9 @@
 
 - **Total Paper Trades Executed:** 38 (Active In-Flight: 6)
 - **Win Rate:** 39.5% (15/38)
-- **Cumulative Gross PnL:** ₹-1,028.27
+- **Cumulative Gross PnL:** ₹-1,584.47
 - **Total Platform Friction:** -₹705.00
-- **Cumulative Net PnL (After Fees):** **₹-1,733.27**
+- **Cumulative Net PnL (After Fees):** **₹-2,289.47**
 
 ---
 
@@ -63,4 +63,4 @@
 | 2026-12-29 | `BOSCHLTD.NS` | BUY | 09:50 IST | 13:40 IST | 13 | 2855.00 | 2792.50 | 2948.75 | 2792.50 | STOP_LOSS | -812.50 | -15.00 | **-827.50** |
 | 2026-12-30 | `DIXON.NS` | BUY | 10:30 IST | 15:15 IST | 1 | 11516.00 | 11496.00 | 12264.50 | 11017.00 | EOD_FLAT | -20.00 | -15.00 | **-35.00** |
 | 2026-12-31 | `HAVELLS.NS` | SELL | 11:30 IST | 15:10 IST | 41 | 1025.90 | 1033.90 | 995.00 | 1046.50 | 1430_CUT_EARLY | -328.00 | -15.00 | **-343.00** |
-| 2027-01-01 | `PERSISTENT.NS` | BUY | 10:05 IST | 14:30 IST | 11 | 6240.00 | 6213.50 | 6355.88 | 6162.75 | 1430_CUT_EARLY | -291.50 | -15.00 | **-306.50** |
+| 2027-01-01 | `BERGEPAINT.NS` | BUY | 09:50 IST | 10:30 IST | 196 | 423.45 | 419.12 | 429.94 | 419.12 | STOP_LOSS | -847.70 | -15.00 | **-862.70** |
